@@ -1,3 +1,7 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Student = void 0;
+exports.greeter = greeter;
 var Student = (function () {
     function Student(firstName, middleInitial, lastName) {
         this.firstName = firstName;
@@ -7,8 +11,12 @@ var Student = (function () {
     }
     return Student;
 }());
+exports.Student = Student;
 function greeter(person) {
     return "Hello, " + person.firstName + " " + person.lastName;
 }
 var user = new Student("Jane", "M.", "User");
-document.body.innerHTML = greeter(user);
+if (typeof document !== "undefined" && document.body) {
+    document.body.innerHTML = greeter(user);
+}
+//# sourceMappingURL=greeter.js.map
